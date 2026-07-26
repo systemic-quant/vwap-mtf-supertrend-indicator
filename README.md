@@ -29,7 +29,7 @@ The **Institutional VWAP + MTF Supertrend Scalper Pro** is a high-conviction int
 The indicator tracks total trades executed per intraday session and automatically resets at the open (`time("D")`). Once 3 qualified signals fire, the system locks up to prevent overtrading during late-day choppy consolidation.
 2. Volumetric Gate (Institutional Order Flow Filter):
 Signals will **never** trigger on weak volume. The breakout candle must carry a configurable volume surge (Default: `> 1.2x` of its 20-period SMA) to confirm real institutional participation.
-3. **Candle Body Conviction Gate (> 50% Body-to-Range):
+3. Candle Body Conviction Gate (> 50% Body-to-Range):
 Eliminates false breakouts caused by dojis, spin-tops, or long-wick rejections. The candle body must comprise at least 50% of the entire High-Low range.
 4. State-Transition Crossover Engine:
 Blocks consecutive duplicate signals. Labels fire **strictly once** on the exact bar where alignment flips, giving you clean, non-cluttered chart execution.
