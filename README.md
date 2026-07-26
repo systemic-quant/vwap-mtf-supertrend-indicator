@@ -65,7 +65,7 @@ Price closes **Below VWAP** + HTF Supertrend is **Bearish** + Volume Spike **Pas
 * Min Candle Body:** `50%`
 
 --
-For latest updates and advanced custom scripts nad algos you can oin my channel
+For latest updates and advanced custom scripts nad algos you can join my channel
 https://t.me/+1-hIvYv_4gxiYTRl
 ---
 
