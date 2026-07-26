@@ -63,6 +63,8 @@ Price closes **Below VWAP** + HTF Supertrend is **Bearish** + Volume Spike **Pas
 * Max Signals Per Session:** `3`
 * Min Volume Threshold:** `1.2x`
 * Min Candle Body:** `50%`
+
+--
 For latest updates and advanced custom scripts nad algos you can oin my channel
 https://t.me/+1-hIvYv_4gxiYTRl
 ---
