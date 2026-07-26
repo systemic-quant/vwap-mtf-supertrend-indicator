@@ -9,6 +9,10 @@
     </td>
   </tr>
 </table>
+Trading View Script Link
+https://in.tradingview.com/script/EoYskW99-Vwap-Supertrend-Intraday-Scalp/       
+
+
 ⚡ Institutional VWAP + MTF Supertrend Scalper (Session Capped Engine)
 
 📌 Overview
